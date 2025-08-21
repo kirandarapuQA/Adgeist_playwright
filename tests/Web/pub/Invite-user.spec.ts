@@ -1,4 +1,4 @@
-import { test, expect } from '../fixtures/login.fixture.js';
+import { test, expect } from '../../fixtures/login.fixture.js';
 
 test('test', async ({ page }) => {
   

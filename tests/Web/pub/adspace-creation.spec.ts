@@ -1,4 +1,4 @@
-import { test, expect } from '../fixtures/login.fixture.js';
+import { test, expect } from '../../fixtures/login.fixture.js';
 import path from 'path';
 
 test('Create Adspace flow', async ({ page }) => {

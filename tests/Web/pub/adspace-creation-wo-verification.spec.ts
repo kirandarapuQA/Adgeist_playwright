@@ -1,4 +1,5 @@
-import { test, expect } from '../fixtures/login.fixture.js';
+// Update the import path below if the file is located elsewhere
+import { test, expect } from '../../fixtures/login.fixture.js';
 
 
 test('test', async ({ page }) => {
